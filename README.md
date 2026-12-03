@@ -1,12 +1,16 @@
-<p align="center"><code>mobile security · reverse · misc</code></p>
+```
+▬▬▬▬.◙.▬▬▬▬
+  ▂▄▄▓▄▄▂                                                        ╫►►        ▁▁ ▓
+◢◤ █▀▀████▄▄▄▄▄▄▄◢◤            ● ● ● ▄▄▄▄▄▄▄████▮                ╫       █████████
+█  Dahe'S GITHUB █▀▀▀▀╬            ▂▃▄▅████▀▀▀████▅▄            ╫    ▟██⍁██⍁██⍁███▙
+◥█████████◤                       ▄█████ FRONTEND █████▄       ▜████ LEARN PYTHON ████▛
+══╩════╩══                         ◥⊙▲⊙▲⊙▲⊙▲⊙▲⊙▲⊙▲⊙▲⊙▲◤         ▜███████████████████▛╬
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+```
 
-```bash
-> whoami
-> Security hobbyist · broad interests · mainly focused on mobile security
+### Information
+**Hi there, I'm [AlenIrving](https://alenirving.github.io/). 👋 A security hobbyist mainly focused on mobile security.**
 
-> about
-> infront next feel judgement for scorpio
+> infront next feel judgement for scorphio
 
-> contact
-> github: [alenirving](https://github.com/AlenIrving)
-> blog: https://alenirving.github.io/
+[<img src ="https://img.shields.io/badge/🌐-alenirving.github.io-%23.svg?style=for-the-badge&logo=&logoColor=white%22">](https://alenirving.github.io/)
